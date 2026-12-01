@@ -18,7 +18,7 @@ export class ScarletShowcasePageComponent implements AfterViewInit {
 
   eventActive: boolean = false;
 
-  eventPage: string = 'https://rutgers.campuslabs.com/engage/event/11286317';
+  eventPage: string = 'https://app.suitable.co/institution/9346/activities/815719';
 
   constructor(public breakpointManager: BreakpointManagerService, public settings: SettingsService) {}
 
